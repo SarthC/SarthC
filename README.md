@@ -1,4 +1,4 @@
-# Hi there, I'm Sarthak Choudhari
+# Sarthak Choudhari — Building Systems That Matter.
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Full+Stack+%26+AI+Developer;2x+Cross-Country+Gold+Medalist;Tech+Enthusiast+%26+Builder" alt="Typing SVG" />
@@ -109,18 +109,8 @@
 
 ### Other Repositories
 - **[NetSage AI](https://github.com/SarthC/Netsage-AI):** An AI-assisted network troubleshooting tool built for Cisco Packet Tracer during my Cisco Virtual Internship.
+- **[InAmigos Web](https://github.com/SarthC/InAmigos-Web):** A customized awareness website and UX improvement project built during my internship at InAmigos Foundation.
 - **[E-Plant Shopping](https://github.com/SarthC/e-plantShopping):** A dynamic e-commerce platform interface built for browsing, managing, and purchasing indoor and outdoor plants.
-- **[Feedback Form](https://github.com/SarthC/Feedback_Form):** A streamlined, responsive web application for collecting and structuring user feedback effectively.
-- **[Simple Interest Calculator](https://github.com/SarthC/simpleinterestcalculator):** A fast and intuitive utility application to compute simple interest on investments or loans.
-
----
-
-## Certifications
-
-- **Machine Learning with Python** — IBM
-- **Front-End Dev using React** — IBM
-- **Computer Networking** — Google
-- **Cisco Networking Basics** — Cisco
 
 ---
 
